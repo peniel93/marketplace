@@ -1,8 +1,8 @@
 <?php
 $host = 'localhost';
 $dbname = 'marketplace_db';
-$username = 'root';  // Default XAMPP user
-$password = '';      // Default XAMPP password
+$username = 'root';
+$password = '';
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname", $username, $password);
